@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "SugarBalloon 轻度回收",
+  "version": "1.0.0",
+  "description": "在 SugarBalloon 中手动卸载后台标签页。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvYBQ1TZ0WYFZui2ifPabYaSPZYri91Rl+hf2HnHMLT2hsO5zsraiqTs549YjjZyNN6jQE3rhKfjOQ+8lMxE5UyluoDiKWTOhxVBNrMi1ouprbyYdicgIPKAJIv6mhNX+KLqJ+Bzd02EhsNOtYFkdg0aI7+KxPdmRVRjXXE+pTW2Mu3pXggGSLbzReqBZzcfIJgQjkzUijmSWWI+Nb+XpfUxJTl4BvJsxyIjdjzAQxLEp2ksn1w2YXLOX05iD2VNf2Kh8YmRvRuIf7qDWQjmJSZoo/SC2MpWZNZrUcMrFl67u4y9Au56Sq/cHSg4HycH5aPCjs1Foc+jAfxMeMqBWBQIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "tabs"
+  ],
+  "action": {
+    "default_title": "连接 SugarBalloon"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

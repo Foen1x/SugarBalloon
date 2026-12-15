@@ -1,0 +1,23 @@
+# SwiftPM 构建缓存和应用打包产物
+/.build/
+/.swiftpm/
+/dist/
+
+# Xcode 本机状态、构建和测试结果
+/DerivedData/
+xcuserdata/
+*.xcresult/
+*.xcarchive/
+
+# Chrome 生成的扩展元数据、打包文件和私钥
+/ChromeExtension/_metadata/
+/ChromeExtension.crx
+/ChromeExtension.pem
+
+# 图标选型草稿，正式资源位于 Resources/Icons/
+/docs/design/icon-candidates/
+
+# macOS 和本地开发工具
+.DS_Store
+._*
+/.codex/
