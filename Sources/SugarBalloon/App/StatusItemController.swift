@@ -47,7 +47,9 @@ final class StatusItemController: NSObject, NSPopoverDelegate {
             popover.close()
         } else {
             monitor.menuOpen = true
+            NSApp.activate()
             popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
+            popover.contentViewController?.view.window?.makeKey()
         }
     }
 
